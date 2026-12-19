@@ -1,0 +1,6 @@
+# 文本文件在仓库里一律存 LF(本机工作目录是 CRLF,git 提交时自动转换)
+* text=auto eol=lf
+
+*.jpg binary
+*.jpeg binary
+*.png binary

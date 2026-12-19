@@ -1,0 +1,9 @@
+# 解包 / 格式化出来的官方程序:厂商代码,体积大(约 370 MB),只留在本地工作目录
+/app_asar/
+/app_asar_pretty/
+
+# js-beautify 的本地安装(package.json / package-lock.json 保留,用来固定版本)
+/tools/jsbeautify/node_modules/
+
+__pycache__/
+*.pyc

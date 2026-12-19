@@ -1,0 +1,31 @@
+# one complete connect session of the official app (LOVINGCOOL MONITOR v2.3.50),
+# copied verbatim from %APPDATA%\LOVINGCOOL_MONITOR_INTERNAL\logs\main.log
+# ('ComfirmStr' is the app's own typo for the request cmd number + raw response hex)
+[2026-12-19 19:48:11.683] [info]  设备插入
+[2026-12-19 19:48:11.696] [info]  Start connecting USB\VID_33C3&PID_7791\A247503XX000000
+[2026-12-19 19:48:11.698] [info]  localClient true
+[2026-12-19 19:48:11.716] [info]  client start connect finshed
+[2026-12-19 19:48:11.716] [info]  connect getDeviceInfo
+[2026-12-19 19:48:12.422] [info]  action getDeviceInfo
+[2026-12-19 19:48:12.424] [info]  sendData: 6
+[2026-12-19 19:48:12.427] [info]  收到新数据chunk: 55aa0b01067b22636d64223a22696e666f222c2264617461223a7b2275696422...
+[2026-12-19 19:48:12.428] [info]  6 "Result data:", {"status":200,"cmd":"info","data":{"uid":"045868142D47","width":480,"height":480,"diplay_on":true,"brightness":100,"i_blocks":4096,"i_block_size":2048,"i_block_free":63979,"i_path":"","model":"TXW818-ST7701S-4.0inch","version":"4.5","shape":"0BB1","region":"","angle":270}}
+[2026-12-19 19:48:12.429] [info]  action setMotorConfig
+[2026-12-19 19:48:12.429] [info]  getDeviceInfo result: 200
+[2026-12-19 19:48:12.430] [info]  device connect done
+[2026-12-19 19:48:12.435] [info]  action setMotionTimeout
+[2026-12-19 19:48:12.436] [info]  setMotionTimeout [ 0, 10 ]
+[2026-12-19 19:48:12.437] [info]  value: 000a
+[2026-12-19 19:48:12.439] [info]  sendData: 21
+[2026-12-19 19:48:12.470] [info]  21 ComfirmStr: 00 55aa080015001c01
+[2026-12-19 19:48:12.470] [info]  21 "Result data:", {}
+[2026-12-19 19:48:12.471] [info]  action setRealTimePlayTimeout
+[2026-12-19 19:48:12.471] [info]  setRealTimePlayTimeout [ 10 ]
+[2026-12-19 19:48:12.472] [info]  value: 0a
+[2026-12-19 19:48:12.472] [info]  action setLight
+[2026-12-19 19:48:12.473] [info]  value: 5a
+[2026-12-19 19:48:12.473] [info]  action live
+[2026-12-19 19:48:12.474] [info]  live
+[2026-12-19 19:48:12.501] [info]  sendData: 38
+[2026-12-19 19:48:12.502] [info]  sendData: 3
+[2026-12-19 19:48:12.943] [info]  sendData: 17
