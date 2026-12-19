@@ -151,3 +151,7 @@ python lcmonitor.py demo
 - [x] `demo` 结束(默认不发重启)后:屏的表现正常
 - [x] `demo --restart` 后:屏重新出现,表现正常
 - [ ] (可选,没专门问)`show --image 你的图.jpg`:真实照片 / 主题画面的观感(JPEG 质量、色彩)
+
+## 许可证
+
+MIT,见 [LICENSE](LICENSE)。文档和代码都在其内,可以自由使用和修改,包括放进闭源项目;保留版权声明和许可声明即可。

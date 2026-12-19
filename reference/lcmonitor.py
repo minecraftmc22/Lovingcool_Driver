@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """LOVINGCOOL MONITOR(宏泰 HT_LCD 公版固件)串口屏协议参考实现 —— 零第三方依赖。
 
 协议来源:静态逆向 resources/app.asar 里的 main/_baseClass/device.js,
@@ -24,6 +25,8 @@
   4. 保活 0x11 有应答,推流期间会积压在缓冲里;command() 按命令码匹配应答,读到旧应答会跳过。
 COM 口是独占的:运行前先退出托盘里的官方程序,否则打开会报"拒绝访问"。
 已在真机(TXW818-ST7701S-4.0inch,固件 4.5,480×480)上验证:info、demo(5 / 30 / 60 fps、全速)、restart、recover。
+
+许可证:MIT,见仓库根目录的 LICENSE。可以自由使用和修改(包括闭源项目),保留版权声明和许可声明即可。
 """
 from __future__ import annotations
 
